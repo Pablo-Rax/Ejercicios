@@ -1,0 +1,14 @@
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\bin\Debug\net9.0\proyecto_2.exe
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\bin\Debug\net9.0\proyecto_2.deps.json
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\bin\Debug\net9.0\proyecto_2.runtimeconfig.json
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\bin\Debug\net9.0\proyecto_2.dll
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\bin\Debug\net9.0\proyecto_2.pdb
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.AssemblyInfoInputs.cache
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.AssemblyInfo.cs
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.csproj.CoreCompileInputs.cache
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.dll
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\refint\proyecto_2.dll
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.pdb
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\proyecto_2.genruntimeconfig.cache
+C:\Users\INTERCDUAL\Desktop\carpeta_c#\proyecto_2\obj\Debug\net9.0\ref\proyecto_2.dll
